@@ -35,8 +35,6 @@ Android & Kotlin Multiplatform Engineer specializing in scalable cross-platform 
 
 ## 🎓 Education
 
-**M.Sc. in Computer Science (Part-Time / Evening)**, Faculty of Computer Science and Artificial Intelligence, Benha University, Benha, Egypt, 2026 - Present
-
 **B.Sc. in Computer Science**, Faculty of Science, Benha University, Benha, Egypt, 2019 - 2023, GPA: 3.24/4.0
 
 ---
