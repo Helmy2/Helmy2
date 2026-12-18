@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Mohamed Helmy — Android &amp; Kotlin Multiplatform Engineer">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="278" rx="15.5"/>
+    </clipPath>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#cfccc2" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="glow-indigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4353d8" stop-opacity="0.10"/>
+      <stop offset="65%" stop-color="#4353d8" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#4353d8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-emerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#15803d" stop-opacity="0.08"/>
+      <stop offset="65%" stop-color="#15803d" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#15803d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    @keyframes pulseHalo {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.12; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.72; }
+    }
+    .pulse-halo {
+      animation: pulseHalo 2.6s ease-in-out infinite;
+    }
+    .pulse-dot {
+      animation: pulseDot 2.6s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-halo, .pulse-dot {
+        animation: none;
+      }
+      .pulse-halo {
+        opacity: 0.30;
+      }
+      .pulse-dot {
+        opacity: 1;
+      }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="#f9f8f6"/>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="1200" height="280" fill="url(#dot-grid)"/>
+    <ellipse cx="980" cy="36" rx="400" ry="210" fill="url(#glow-indigo)"/>
+    <ellipse cx="1115" cy="120" rx="260" ry="165" fill="url(#glow-emerald)"/>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#e4e2da" stroke-width="1"/>
+
+  <!-- Top-left monogram badge -->
+  <g>
+    <rect x="40" y="26" width="38" height="38" rx="10" fill="#f1f0ec" stroke="#cfccc2" stroke-width="1.2"/>
+    <text x="59" y="50" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="-0.02em" fill="#17171a">MH</text>
+  </g>
+
+  <!-- Top-right status pill -->
+  <g>
+    <rect x="969" y="30" width="191" height="30" rx="15" fill="#f1f0ec" stroke="#e4e2da" stroke-width="1"/>
+    <circle class="pulse-halo" cx="985" cy="45" r="6.5" fill="#15803d" opacity="0.45"/>
+    <circle class="pulse-dot" cx="985" cy="45" r="3.2" fill="#15803d"/>
+    <text x="998" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#4b4b54">Cairo, Egypt · UTC+2</text>
+  </g>
+
+  <!-- Hero heading & subtitle -->
+  <text x="40" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.025em" fill="#17171a">Mohamed Helmy</text>
+  <text x="40" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#4b4b54">Android &amp; Kotlin Multiplatform Engineer</text>
+
+  <!-- Bottom 4-column proof-point pill row -->
+  <g>
+    <g>
+      <rect x="40" y="178" width="268" height="72" rx="12" fill="#f1f0ec" stroke="#e4e2da" stroke-width="1"/>
+      <text x="58" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.015em" fill="#17171a">30+</text>
+      <text x="58" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.02em" fill="#75757e">Gradle Modules</text>
+    </g>
+    <g>
+      <rect x="324" y="178" width="268" height="72" rx="12" fill="#f1f0ec" stroke="#e4e2da" stroke-width="1"/>
+      <text x="342" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.015em" fill="#17171a">Maven Central</text>
+      <text x="342" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.02em" fill="#75757e">KMP OSS Library</text>
+    </g>
+    <g>
+      <rect x="608" y="178" width="268" height="72" rx="12" fill="#f1f0ec" stroke="#e4e2da" stroke-width="1"/>
+      <text x="626" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.015em" fill="#17171a">~40</text>
+      <text x="626" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.02em" fill="#75757e">Engineers @ NTI</text>
+    </g>
+    <g>
+      <rect x="892" y="178" width="268" height="72" rx="12" fill="#f1f0ec" stroke="#e4e2da" stroke-width="1"/>
+      <text x="910" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.015em" fill="#17171a">Android · iOS · Desktop</text>
+      <text x="910" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500" letter-spacing="0.02em" fill="#75757e">Cross-Platform</text>
+    </g>
+  </g>
+</svg>
